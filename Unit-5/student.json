@@ -1,0 +1,14 @@
+{
+  "name": "Bishvajeet Srivastav",
+  "about": "I am a Computer Science student at Rungta International Skills University, Bhilai. I am passionate about web development and building clean, useful, and accessible applications.",
+  "education": [
+    "B.Tech in Computer Science and Engineering - Rungta International Skills University, Bhilai (2026 - Present, 1st Semester)",
+    "Class XII - Blue Bells English High School (2026)",
+    "Class X - South Point School (2024)"
+  ],
+  "skills": ["HTML5", "CSS3", "JavaScript", "Git and GitHub"],
+  "email": "bishvajeetsrivastav@example.com",
+  "github": "https://github.com/bishvajeet-ai",
+  "githubLabel": "github.com/bishvajeet-ai",
+  "year": 2026
+}
