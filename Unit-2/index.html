@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>TechFest 2026 - Event Registration</h1>
+  <p>Register for the annual college technical festival. Fill in the details below to reserve your seat.</p>
+
+  <form id="registrationForm">
+    <label for="name">Participant Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <fieldset>
+      <legend>Event Category</legend>
+      <input type="radio" id="coding" name="category" value="Coding" required>
+      <label for="coding" class="inline-label">Coding Contest</label><br>
+      <input type="radio" id="robotics" name="category" value="Robotics">
+      <label for="robotics" class="inline-label">Robotics</label><br>
+      <input type="radio" id="design" name="category" value="Design">
+      <label for="design" class="inline-label">Poster Design</label>
+    </fieldset>
+
+    <p>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms" class="inline-label">I accept the event terms and conditions</label>
+    </p>
+
+    <div class="buttons">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+
+  <script>
+    document.getElementById('registrationForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Thank you for registering!');
+    });
+  </script>
+</body>
+</html>
