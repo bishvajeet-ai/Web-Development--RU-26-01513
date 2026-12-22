@@ -19,6 +19,4 @@ Unit-4: Interactive Simple Calculator. A calculator with separate functions for 
 
 Unit-5: Personal Portfolio Website. A portfolio with About Me, Education, Skills and Contact sections, loaded from a JSON file and published with GitHub Pages.
 
-Live portfolio: https://bishvajeet-ai.github.io/Web-Development--RU-26-01513/Unit-5/
-
 Technologies used: HTML5, CSS3, JavaScript, JSON, GitHub and GitHub Pages.
