@@ -1,4 +1,3 @@
-// Load the student details from student.json and fill the page
 fetch('student.json')
   .then(response => response.json())
   .then(data => {
